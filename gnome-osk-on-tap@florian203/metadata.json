@@ -1,0 +1,9 @@
+{
+  "uuid": "gnome-osk-on-tap@florian203",
+  "name": "GNOME OSK on Tap",
+  "description": "Tap the message field in Signal, Claude or ChatGPT to open the on-screen keyboard and keep the text cursor visible.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1
+}

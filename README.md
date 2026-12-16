@@ -85,3 +85,10 @@ The extension checks touch coordinates against the reported cursor after a 140 m
 Other [Electron apps](https://www.electronjs.org/) such as Discord, Slack, Obsidian and VS Code are **untested candidates**. They would need to expose a focused text input and usable cursor coordinates to GNOME. To test a new app, add its lower-case desktop ID without the `.desktop` suffix or its window class to `APP_IDS` in [`extension.js`](gnome-osk-on-tap@florian203/extension.js) before packing. Test tapping, scrolling and opening a conversation separately. Electron alone does not guarantee compatibility.
 
 The extension uses private GNOME Shell keyboard interfaces. A new GNOME release may require code changes. When reporting an issue, include the app version, package source, GNOME Shell version and whether the keyboard opens manually. Please omit chat contents and raw Wayland logs.
+
+
+## Disclaimer
+
+Most of this extension was generated with the help of AI. I have reviewed the code and tested it on my Microsoft Surface Pro 8 running CachyOS and GNOME 51.2. But I cannot guarantee that it will work on other systems or remain compatible with future updates.
+
+This software is provided without warranty. Use it at your own risk. To the extent permitted by law, I am not liable for any damage or data loss arising from its use.
